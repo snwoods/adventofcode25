@@ -1,0 +1,19 @@
+AoC 2025 Day 2
+
+Iterate through range (e.g. 11 - 22)
+Check if each can be divided identically 
+
+OR
+If the begin and end range are the same length:
+	- (throw out anything that isn't even number of digits)
+	- use the first n/2 digits and check if that
+	  is present e.g. for 222220, check if 222 222 is in range
+	- Edge case: when the range is big enough that the first n/2 digits will change during the range
+		- Check both/all
+			e.g. 2100 - 2230 has 2121 and 2222. Simply take the first n/2 of first and second
+				iterate over them if they're different.
+
+The end of 2025 also marked the end of my time with Citrix/XenServer. Having initially started there during my internship and returning after completing my degree, I learned a lot about what it is to be a Software Engineer for a major company like Citrix. From helping to design and develop an internal CI/CD pipeline, to contributing to the ever-improving Xen toolstack, I have learned so much that I will take with me throughout my career. Not to mention the friends I've made friends for life!
+
+
+Having spent some time with my family over Christmas getting settled into our new home, I'm now looking for my next opportunity!
